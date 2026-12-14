@@ -2,7 +2,7 @@ import AboutPreview from "@/components/home/AboutPreview";
 import CtaBand from "@/components/home/CtaBand";
 import FeaturedGraduates from "@/components/home/FeaturedGraduates";
 import Hero from "@/components/home/Hero";
-import StatsBand from "@/components/home/StatsBand";
+import HowWeTrain from "@/components/home/HowWeTrain";
 import TrialAndTestimonial from "@/components/home/TrialAndTestimonial";
 import { getNextTrial } from "@/data/trial";
 
@@ -20,8 +20,8 @@ export default function Home() {
   return (
     <>
       <Hero trial={trial} />
-      <StatsBand />
       <AboutPreview />
+      <HowWeTrain />
       <FeaturedGraduates />
       <TrialAndTestimonial trial={trial} />
       <CtaBand />
